@@ -1,1 +1,1 @@
-Welcome to the chocryption wiki!
+[Project Overview](https://github.com/ChoCryption/chocryption/wiki/Project-Overview)
