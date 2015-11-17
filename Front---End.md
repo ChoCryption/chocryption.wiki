@@ -4,7 +4,7 @@ ChoCryption helps users embed hidden messages in images using a cryptography tec
 
 Upon navigating to ChoCrypt, users are brought to the home page, 'Encrypt', where they can submit their secret message by typing into the input box that says 'your message*.   
 
-** Encrypt and Encode ** 
+**Encrypt and Encode** 
 
 The message is run through an encoding process that uses a stenography module to embed that message inside an image provided by our website.  When the process completes, the page will show a photo that actually contains the user's secret message!  Now the user can copy the message send it to a friend, and tell them to decode it on ChoCrypt.
 
@@ -13,7 +13,7 @@ Study the website architecture diagram on this wiki to see the server 'path' fro
 
 'EncodeController.Encode' has many checks to make sure that the image specified as the 'imageFile' to 'embed into' is in fact, an image.  It will try to coerce other image formats to the .png type.  If successful, there will be a .png file in the 'encoded' folder with the embedded message.
 
-** Decrypt and Decode ** 
+**Decrypt and Decode** 
 
 To extract the message in an image, simply upload it to the 'Decrypt' page, where it is passed through a decoding process. If the image uploaded contained a hidden message, the page should display it back to the user.
 
