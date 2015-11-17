@@ -13,6 +13,8 @@ choCryption provides users with a convenient way to take their message privacy t
 
 The following is a brief overview of the project implementation architecture
 
+![](http://i.imgur.com/OKJmEYy.png)
+
 ### Frontend
 
 The front-end of the application was constructed with Angular, and styled with CSS.
