@@ -24,3 +24,13 @@ The application is powered by a Node express application on the backend, with th
 ### Encryption/Decryption Logic
 
 Processing of encryption and decryption is handled by a customized version the npm module [Steganography](https://www.npmjs.com/package/steganography)
+
+### Requirements
+
+Please use node version 5.0.0 when running.
+
+### Deployment
+
+Deployment is currently set up for use with Docker. The docker image can easily be deployed with services like Digital Ocean or AWS container services.
+
+For additional documentation on how to set up your own docker image and server, please see the following post: http://nickfujita.com/deploying-your-node-app-with-docker/
